@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Contact | Utkarsha Portfolio{% endblock %}
+{% block content %}
+<section class="page-heading">
+    <p class="eyebrow">LET'S CONNECT</p>
+    <h1>Contact <span>Me</span></h1>
+    <p class="muted">Have an opportunity, question or project idea? Send me a message.</p>
+</section>
+
+<section class="contact-layout">
+    <div class="contact-copy">
+        <h2>Get in touch</h2>
+        <p class="muted">Use the form to send a message. Your submitted details will be stored in the website's SQLite database.</p>
+        <div class="contact-detail"><span>Email</span><p>Add your email address here</p></div>
+        <div class="contact-detail"><span>Interested in</span><p>Python · AI · Internships</p></div>
+    </div>
+
+    <form class="contact-form" method="POST" action="{{ url_for('contact') }}">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required>
+
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="Enter your email" required>
+
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text" placeholder="What is this about?" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+        <button class="btn primary submit-btn" type="submit">Send Message</button>
+    </form>
+</section>
+{% endblock %}

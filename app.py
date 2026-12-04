@@ -25,6 +25,7 @@ def init_db():
                 created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
             )
         """)
+init_db()
 
 
 @app.route("/")
